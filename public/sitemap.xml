@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-        <loc>https://ciyoku.github.io/public/</loc>
+        <loc>https://ciyoku.pages.dev/</loc>
     </url>
     <url>
-        <loc>https://ciyoku.github.io/public/about/</loc>
+        <loc>https://ciyoku.pages.dev/about/</loc>
     </url>
     <url>
-        <loc>https://ciyoku.github.io/public/categories/</loc>
+        <loc>https://ciyoku.pages.dev/categories/</loc>
     </url>
     <url>
-        <loc>https://ciyoku.github.io/public/posts/</loc>
+        <loc>https://ciyoku.pages.dev/posts/</loc>
     </url>
     <url>
-        <loc>https://ciyoku.github.io/public/tags/</loc>
+        <loc>https://ciyoku.pages.dev/tags/</loc>
     </url>
 </urlset>
