@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 Allow: /
-Sitemap: https://ciyoku.pages.dev/sitemap.xml
+Sitemap: https://ciyoku.us.ci/sitemap.xml
