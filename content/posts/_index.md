@@ -1,6 +1,6 @@
 +++
-title = "My Blog"
-description = "My blog site."
+title = "Blog"
+description = "Site blog."
 sort_by = "date"
 template = "posts.html"
 page_template = "post.html"
