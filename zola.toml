@@ -37,9 +37,9 @@ nav = [
   { name = "about", path = "/about" },
 ]
 
-name = "Ciyoku"
+name = "Ciyoku: أبو مسلم التميمي"
 handle = "أخباري"
-bio = "A personal space for software projects, ideas, and the heritage of Ahl al-Bayt."
+bio = "A personal space for software projects, ideas."
 avatar = "img/IMG.webp"
 links = [
   { name = "GitHub", icon = "github", url = "https://github.com/ciyoku" },
@@ -47,7 +47,7 @@ links = [
 ]
 blog_section_path = "/posts"
 
-back_link_text = "Back"
+back_link_text = "Back/الرجوع"
 color_scheme = "auto" # "auto" | "light" | "dark"
 
 # og_image = "https://github.com/isunjn/serene/blob/main/screenshot.png?raw=true"
