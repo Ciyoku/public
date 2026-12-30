@@ -37,12 +37,14 @@ nav = [
   { name = "about", path = "/about" },
 ]
 
-name = "Ciyoku: أبو مسلم التميمي"
-handle = "أخباري"
+name = "Ciyoku"
+handle = "أبو مسلم التميمي"
 bio = "A personal space for software projects, ideas."
 avatar = "img/IMG.webp"
 links = [
   { name = "GitHub", icon = "github", url = "https://github.com/ciyoku" },
+  { name = "Telegram", icon = "telegram", url = "https://t.me/mobkah" },
+  { name = "Instagram", icon = "instagram", url = "https://instagram.com/qkkv" },
   { name = "Email", icon = "email", url = "mailto:qkkv@proton.me" },
 ]
 blog_section_path = "/posts"
