@@ -1,6 +1,6 @@
 base_url = "https://ciyoku.us.ci"
 title = "Ciyoku"
-description = ""
+description = "A personal space for software projects, ideas."
 default_language = "en"
 theme = "serene"
 output_dir = "public"
