@@ -33,9 +33,9 @@ anchors = "on"
 [extra]
 
 nav = [
-  { name = "posts | المقالات", path = "/posts" },
-  { name = "about | عنّي", path = "/about" },
   { name = "projects | المشاريع", path = "/projects" },
+  { name = "about | عنّي", path = "/about" },
+  { name = "posts | المقالات", path = "/posts" },
 ]
 
 name = "Ciyoku"
