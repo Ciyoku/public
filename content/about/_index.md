@@ -1,5 +1,5 @@
 +++
-title = "About me"
+title = "about | عنّي"
 description = "About أبو مسلم التميمي"
 template = "prose.html"
 insert_anchor_links = "none"

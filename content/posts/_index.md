@@ -1,5 +1,5 @@
 +++
-title = "Blog"
+title = "Blog | المقالات"
 description = "Site blog."
 sort_by = "date"
 template = "posts.html"
