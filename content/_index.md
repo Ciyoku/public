@@ -13,4 +13,4 @@ recent_max = 2
 recent_more_text = "«more/المزيد»"
 +++
 
-This little corner of the internet is a place where I gather the things I create, the thoughts I come across, and the things I want to hold on to. A small reflection of what I enjoy and what matters to me.
+A quiet little corner of the internet where I keep my thoughts, writings, and things I find worth remembering. A reflection of the interests I carry and the ideas I return to. :)
