@@ -35,6 +35,7 @@ anchors = "on"
 nav = [
   { name = "posts", path = "/posts" },
   { name = "about", path = "/about" },
+  { name = "projects", path = "/projects" },
 ]
 
 name = "Ciyoku"
