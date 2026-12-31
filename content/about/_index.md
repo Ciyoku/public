@@ -16,7 +16,7 @@ I've been working on [منصة خبر](https://thekhbr.top) and [المكتبة 
 
 I don't have much to say about myself. This website is simply a place to keep my work, thoughts, and whatever I find worth writing down.
 
-{% <detail title="عني بالعربية" default_open={false}> %}
+{% <detail title="عنّي" default_open={false}> %}
 
 <div dir="rtl" lang="ar">
 
